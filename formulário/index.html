@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulários</title>
+</head>
+<body>
+    <h1>Trabalhando com formulários</h1>
+    <p>Formulário simples</p>
+
+
+
+        <form action="cadastro.php" method="post">        
+            <p><label for="inome">Nome:</label>     
+                <input type="text" name="nome" id="inome">    
+            </P>
+            <p><label for="isobrenome">sobrenome:</label>
+                <input type="text" name="sobrenome" id="isobrenome">
+            </p>
+            <input type="submit" value="Criar Conta">
+
+
+        </form>
+
+        <h1>Formulário de cadastro</h1>
+
+        <form action="cadastro.php" method="post">
+        <label for="">
+            <p>Nome:</p></label>
+        <input type="text" name="nome" id="inome">
+        <label for="">
+            <p>E-mail:</p> </label>
+        <input type="text" name="E-mail" id="ie-mail">    
+        <label for="">
+            <p>Senha:</p></label>
+        <input type="password" name="Senha" id="isenha">
+        </form>
+        <input type="submit" value="criar seu cadastro">
+
+        <!--botão de opção (radio), só permite marcar um-->
+        
+            <p> Cor favorita</p>
+            <input type="radio" name="dourado" id="idourado">
+            <label for="idourado">dourado</label>
+        </label>
+</body>
+</html>
